@@ -71,6 +71,7 @@ TIPOS_OBJETO = {
     "cone": {"categoria": "obstaculo", "largura": 30, "altura": 30, "penalidade": 1.2},
     "oleo": {"categoria": "obstaculo", "largura": 56, "altura": 40, "penalidade": 1.8},
     "buraco": {"categoria": "obstaculo", "largura": 50, "altura": 36, "penalidade": 2.2},
+    "poluicao": {"categoria": "obstaculo", "largura": 54, "altura": 40, "penalidade": 1.5},
     "bateria": {"categoria": "item", "largura": 26, "altura": 36, "impulso": DURACAO_IMPULSO},
 }
 TIPOS_OBSTACULO = [nome for nome, info in TIPOS_OBJETO.items() if info["categoria"] == "obstaculo"]

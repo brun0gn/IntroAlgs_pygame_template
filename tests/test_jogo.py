@@ -3,7 +3,9 @@ from collections import defaultdict
 import pygame
 
 from src import partida
+from src.config import TIPOS_OBJETO, TIPOS_OBSTACULO
 from src.jogo import ler_comandos, montar_titulo_janela
+from src.sprites import carregar_sprites
 
 
 def _teclas(*pressionadas):
@@ -27,6 +29,17 @@ def test_setas_e_wasd_geram_os_mesmos_comandos():
 
 def test_sem_teclas_nenhum_comando_fica_ativo():
     assert not any(ler_comandos(_teclas()).values())
+
+
+def test_todo_objeto_da_pista_tem_um_sprite():
+    """Se um tipo novo for criado em config.py, ele precisa de desenho em sprites.py."""
+    sprites = carregar_sprites()
+    for tipo in TIPOS_OBJETO:
+        assert tipo in sprites
+
+
+def test_obstaculos_da_proposta_estao_no_jogo():
+    assert set(TIPOS_OBSTACULO) == {"cone", "oleo", "buraco", "poluicao"}
 
 
 def test_titulo_da_janela_mostra_round_e_placar():

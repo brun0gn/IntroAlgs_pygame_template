@@ -353,7 +353,7 @@ def desenhar_menu(tela, estado, fontes):
     textos = [
         "Corra contra um carro autônomo guiado por IA e vença 2 de 3 rounds.",
         "Seu assistente de rota (IA) sugere a faixa mais segura, mas ele pode errar: confira a pista antes de confiar!",
-        "Pegue baterias (energia limpa) para ganhar impulso. Cones, óleo e buracos fazem você perder velocidade.",
+        "Pegue baterias (energia limpa) para ganhar impulso. Cones, óleo, buracos e poluição fazem você perder velocidade.",
         "As caixas verdes mostram o que o sensor da IA detectou; as vermelhas, o que ele não viu.",
     ]
     y = cartao.y + 122

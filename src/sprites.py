@@ -95,6 +95,19 @@ def criar_buraco():
     return imagem
 
 
+def criar_poluicao():
+    """Nuvem de poluição (fumaça escura) sobre a pista."""
+    info = TIPOS_OBJETO["poluicao"]
+    largura, altura = info["largura"], info["altura"]
+    imagem = pygame.Surface((largura, altura), pygame.SRCALPHA)
+    # Cada tupla é um "tufo" da nuvem: (x, y, raio).
+    for x, y, raio in ((15, 24, 14), (28, 16, 15), (40, 24, 13), (27, 28, 12)):
+        pygame.draw.circle(imagem, (128, 118, 96, 225), (x, y), raio)
+    for x, y, raio in ((20, 20, 6), (35, 18, 5), (31, 29, 4)):
+        pygame.draw.circle(imagem, (168, 156, 122, 235), (x, y), raio)
+    return imagem
+
+
 def criar_bateria():
     """Bateria verde (energia limpa) com um raio no centro."""
     info = TIPOS_OBJETO["bateria"]
@@ -117,5 +130,6 @@ def carregar_sprites():
         "cone": criar_cone(),
         "oleo": criar_oleo(),
         "buraco": criar_buraco(),
+        "poluicao": criar_poluicao(),
         "bateria": criar_bateria(),
     }
