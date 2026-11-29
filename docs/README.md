@@ -4,7 +4,7 @@ Esta pasta concentra documentos de planejamento e apoio ao projeto.
 
 ## Arquivos
 
-- `proposta.MD`: proposta inicial do jogo para preenchimento do grupo.
+- `proposta.md`: proposta do jogo, com as atualizações das entregas.
 
 ## Sugestoes de uso
 

@@ -8,7 +8,7 @@ A proposta deve apresentar uma ideia simples, clara e viável para ser desenvolv
 
 Informe o nome provisório do jogo.
 
-**Nome: **
+**Nome:**
 
 > Corrida dos PUCAmigos
 
@@ -86,7 +86,7 @@ Explique quando a partida termina ou como o jogador perde. Exemplos: esgotar as 
 Descreva brevemente os elementos mais importantes, sem precisar detalhar a implementação.
 
 - **Personagem ou elemento principal: carro do jogador.**
-- **Obstáculos ou desafios: cones, poças de óleo e buracos na pista; carro inimigo competindo.**
+- **Obstáculos ou desafios: cones, poças de óleo, buracos e nuvens de poluição na pista; carro inimigo competindo.**
 - **Assistente de rota (IA): destaca a faixa que sugere para a próxima fileira de obstáculos, mas pode errar.**
 - **Itens ou objetos de interação (se houver): baterias/itens de impulso que dão velocidade extra.**
 - **Pontuação, vidas, tempo ou progresso: placar de rounds (0 a 2), barra de progresso da corrida e cronômetro do round.**
@@ -135,3 +135,11 @@ O planejamento foi mantido (corrida em duelo, 3 rounds, baterias e obstáculos).
 
 **Já funciona na Entrega 2:** janela, loop principal, corrida completa em 3 rounds, obstáculos, baterias, IA rival, assistente de rota, placar, cronômetro, vitória/derrota, recorde e testes.
 **Ainda falta:** sons, escolha de dificuldade, pistas diferentes por round e mais ajustes de equilíbrio.
+
+## 16. Versão final (Entrega 3)
+
+- **Implementado:** as regras principais (seção 7), as condições de vitória, derrota e encerramento (seções 8 e 9) e o escopo mínimo (seção 13).
+- **Acrescentado nesta entrega:** o obstáculo de **poluição**, citado na seção 3 e que ainda não existia no jogo.
+- **Indicadores de desempenho:** placar de rounds, cronômetro, barra de progresso, velocidade e melhor tempo salvo em arquivo.
+- **Não implementado (seção 14):** sons, escolha de dificuldade e pistas diferentes por round. O menu inicial existe, mas sem escolha de dificuldade.
+- **Limitação:** a "IA" do rival e do assistente é simulada com regras e sorteios; não há aprendizado de máquina.
